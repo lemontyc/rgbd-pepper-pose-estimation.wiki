@@ -73,3 +73,9 @@
     ```sh
         $ docker port <name_of_container>
     ```
+
+## Force bash
+* Force bash even though image defaults to something else
+    ```sh
+        $ docker exec -it <image_name> /bin/bash
+    ```
