@@ -6,6 +6,7 @@
 * **ROS**: Noetic v1.15.9
 
 ## Hardware
-* **Dell G7 17 (2019):
+* **Dell G7 17 (2019)**:
 * CPU: i7-9750H
 * GPU: NVIDIA GeForce RTX 2060 Mobile
+* Intel RealSense D435i
