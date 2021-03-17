@@ -7,7 +7,7 @@
 
 ## Hardware
 * **Dell G7 17 (2019)**:
-* CPU: i7-9750H
-* GPU: NVIDIA GeForce RTX 2060 Mobile
-* RAM: 16 GB
+    - CPU: i7-9750H
+    - GPU: NVIDIA GeForce RTX 2060 Mobile
+    - RAM: 16 GB
 * Intel RealSense D435i
