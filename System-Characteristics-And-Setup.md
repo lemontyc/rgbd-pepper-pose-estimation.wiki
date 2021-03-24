@@ -6,10 +6,11 @@
 * **ROS**: Noetic v1.15.9
 
 ## Hardware
-* **Dell G7 17 (2019)**:
-    - CPU: i7-9750H
-    - GPU: NVIDIA GeForce RTX 2060 Mobile
+* **Asus Zephyrus G14 (2020)**:
+    - CPU: AMD Ryzen 9 4900HS
+    - GPU: NVIDIA GeForce RTX 2060 with Maz-Q Design
     - RAM: 16 GB
+
 * Intel RealSense D435i
 
 * **~Dell G7 17 (2019)~**:
