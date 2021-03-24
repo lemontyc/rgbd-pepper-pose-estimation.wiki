@@ -1,5 +1,6 @@
 
 ## Software
+Setup below works for mask R-CNN:
 * **Ubuntu**: 20.04.2 LTS (installed as partition with >100 GB)
 * **Docker**: 20.10.3, build 48d30b5   [Installation Guide](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html)
 * **Anaconda**: 1.7.2
